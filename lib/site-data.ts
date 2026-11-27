@@ -154,6 +154,13 @@ export const shelf: ShelfItem[] = [
     logo: "/assets/media/shelf-ya-cli.webp",
   },
   {
+    name: "Wraith",
+    kind: "cli",
+    note: "lets an AI agent perform stdin operations and read stdout/stderr on a host computer",
+    href: "https://github.com/d3uceY/Wraith",
+    logo: "/assets/media/shelf-wraith.webp",
+  },
+  {
     name: "OpenSus",
     kind: "web",
     note: "Paste a GitHub URL, get the repository's activity in one view.",
