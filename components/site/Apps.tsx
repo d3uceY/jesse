@@ -16,7 +16,7 @@ export default function Apps() {
 
       <div className="apps__intro grid">
         <h2 className="apps__title t-large" data-reveal>
-          five things{" "}
+          six things{" "}
           <br />
           you can install
         </h2>

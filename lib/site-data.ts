@@ -23,7 +23,7 @@ export type Product = {
   hrefLabel: string;
 };
 
-/** The five that carry the front of the page. Order is the page order. */
+/** The ones that carry the front of the page. Order is the page order. */
 export const products: Product[] = [
   {
     id: "avnac",
@@ -45,7 +45,7 @@ export const products: Product[] = [
     alt: "Vectile's search screen, returning ranked passages from a library of design books and manuals",
     lede: "A private library for everything you've written, read or downloaded, searchable by meaning.",
     body: "A local RAG search engine for everything you write, read, and keep. Connect your Obsidian vault, projects, Calibre library, and code repos, then find anything with local hybrid search and expose through MCP.",
-    facts: ["Go · SQLite · FTS5 + vectors", "Windows, macOS, Linux", "MCP server for local agents"],
+    facts: ["Go · SQLite · FTS5 + vectors", "Windows, macOS, Linux", "Featured in Awesome Wails"],
     href: "https://github.com/d3uceY/vectile",
     hrefLabel: "github.com/d3uceY/vectile",
   },
@@ -85,6 +85,18 @@ export const products: Product[] = [
     href: "https://github.com/d3uceY/NooBoo",
     hrefLabel: "github.com/d3uceY/NooBoo",
   },
+  {
+    id: "sambista",
+    name: "Sambista",
+    logo: "/assets/media/logo-sambista.webp",
+    shot: "/assets/media/app-sambista.webp",
+    alt: "Sambista's overview screen: a service seal, the list of shares, active connections and Samba service controls",
+    lede: "Samba control for a Linux file server, from its terminal or any browser on the LAN.",
+    body: "Shares, users, live connections and service control for Samba. Built this for my Home lab.",
+    facts: ["Go · Samba 4.x · systemd", "Linux file servers", "Web UI + CLI"],
+    href: "https://github.com/d3uceY/Sambista",
+    hrefLabel: "github.com/d3uceY/Sambista",
+  },
 ];
 
 export type ShelfItem = {
@@ -98,16 +110,23 @@ export type ShelfItem = {
 /** Everything past the five. Four rows until you ask for the rest. */
 export const shelf: ShelfItem[] = [
   {
+    name: "Ya-CLI",
+    kind: "cli",
+    note: "Command shortcuts and aliases. This is what Ya-GUI drives.",
+    href: "https://github.com/d3uceY/Ya-CLI",
+    logo: "/assets/media/shelf-ya-cli.webp",
+  },
+  {
     name: "Ya-GUI",
     kind: "desktop",
     note: "A window for the Ya alias manager. Also picked by Awesome Wails.",
     href: "https://github.com/d3uceY/Ya-GUI",
-    logo: "/assets/media/shelf-ya-gui.webp",
+    logo: "/assets/media/shelf-ya-cli.webp",
   },
   {
     name: "Cokpyt",
     kind: "desktop",
-    note: "pip with a window. Install, upgrade and read the output without the flag guide.",
+    note: "pip with a window. Install, upgrade and read the output without the flag guide. Also picked by Awesome Wails.",
     href: "https://d3ucey.github.io/Cokpyt/",
     logo: "/assets/media/shelf-cokpyt.webp",
   },
@@ -145,13 +164,6 @@ export const shelf: ShelfItem[] = [
     note: "Elevator music for the terminal while a command runs.",
     href: "https://github.com/d3uceY/Piper",
     logo: "/assets/media/shelf-piper.webp",
-  },
-  {
-    name: "Ya-CLI",
-    kind: "cli",
-    note: "Command shortcuts and aliases. This is what Ya-GUI drives.",
-    href: "https://github.com/d3uceY/Ya-CLI",
-    logo: "/assets/media/shelf-ya-cli.webp",
   },
   {
     name: "Wraith",

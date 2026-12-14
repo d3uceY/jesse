@@ -186,7 +186,7 @@ export function buildJsonLd() {
         "@type": "ItemList",
         "@id": `${SITE_URL}#apps`,
         name: "Shipped apps",
-        description: "Five installable, open-source desktop apps by Jesse.",
+        description: "Six installable, open-source apps by Jesse.",
         numberOfItems: APPS.length,
         itemListOrder: "https://schema.org/ItemListOrderAscending",
         itemListElement: APPS.map((app) => ({
