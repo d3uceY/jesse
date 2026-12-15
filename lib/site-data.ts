@@ -90,7 +90,7 @@ export const products: Product[] = [
     name: "Sambista",
     logo: "/assets/media/logo-sambista.webp",
     shot: "/assets/media/app-sambista.webp",
-    alt: "Sambista's overview screen: a service seal, the list of shares, active connections and Samba service controls",
+    alt: "Sambista's overview screen: totals for shares, users, connections and service, host load, top shares and recent activity",
     lede: "Samba control for a Linux file server, from its terminal or any browser on the LAN.",
     body: "Shares, users, live connections and service control for Samba. Built this for my Home lab.",
     facts: ["Go · Samba 4.x · systemd", "Linux file servers", "Web UI + CLI"],
